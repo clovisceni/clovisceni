@@ -1,4 +1,4 @@
-![Clóvis Rocha — Análise e desenvolvimento de sistemas](./perfil.svg)
+![Clovis Rocha — Análise e desenvolvimento de sistemas](./perfil.svg)
 
 Desenvolvo aplicações web para pequenos negócios e educação. Minha experiência como professor de informática e representante comercial me ajuda a entender o que acontece antes e depois de cada clique, da chamada de uma turma ao primeiro pedido de um cliente.
 
